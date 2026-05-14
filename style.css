@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: hidden;
+}
+
+body {
+    background-color: #090808;
+    margin-top: -15px;
+}
+header {
+    background-image: linear-gradient(to right top, #070707, #161616, #202020, #2c2c2c, #373737);
+    border-radius: 35px;
+    position: fixed;
+    margin: 40px 320px;
+    width: 740px;
+    
+}
+header nav ul {
+    /* Deixa o conteudo no meio */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Espaçamento  */
+    gap: 40px;
+    
+   
+}
+header nav ul li   {
+    /* Muda a setinha do mouse  */
+   cursor: pointer;
+   color: aliceblue;
+   font-size: 15px;
+   font-family: "Roboto Condensed", sans-serif;
+   position:relative;
+   padding: 5px 0px;
+   text-decoration: none;
+
+   transition: transform 0.5s ease;
+}
+
+.nav_lista a{
+    text-decoration: none;
+    color: #C5A253;
+}
+.nav_lista:hover{
+    transform: scale(1.2);
+
+}
+
+.paragrafo_Miyagi{
+    display: flex;
+    justify-content: end;
+    margin-right: 15%;
+}
+
+.sobrenós{
+    color: #C5A253;
+    text-align: justify;
+    font-size: 20px;
+    font-family: "Roboto Condensed", sans-serif;
+    margin-top: 20px;
+    position: relative;
+    right:10%;
+}
+
+.Miyagi {
+    margin-top: 10%;
+}
+.Informações {
+    color: #C5A253;
+    font-family: "Roboto Condensed", sans-serif;
+    margin-top: 130px;  
+
+}
+
+.ListaInfo {
+    display: flex;
+    gap: 40px;
+    padding: 5px 0px;
+    position: relative;
+    right: -2%;
+
+}
+
+.IconeInst {
+    position: relative;
+    right: -26%;
+    margin-top: -14px;
+}
+
+.Iconezap {
+    position: relative;
+    margin-top: 1px;
+}
+
+.Endereço {
+    margin-bottom: 30px;
+    position: relative;
+    left: 2%;
+}
+  
+
+

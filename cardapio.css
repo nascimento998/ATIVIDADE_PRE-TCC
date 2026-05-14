@@ -1,0 +1,78 @@
+body {
+      background-color:#000;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      min-height: 100vh;
+    }
+    .page {
+      position: relative;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* ---- Header ---- */
+    .header {
+      text-align: center;
+      border-bottom: 1px solid ;
+      position: relative;
+    }
+    
+    .header h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 60px;
+      font-weight: 500;
+      color: #C5A253;
+    }
+
+    .header .subtitulo {
+      font-size: 20px;
+      color: #C5A253;
+    }
+     .section-header h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 300px;
+      font-weight: 600;
+      color: #C5A253;
+      
+    }
+    ---- Menu table ----
+    table {
+      width: 100%;
+    }
+
+    tr:hover td {
+      background: rgba(184,137,42,0.05);
+    }
+    .item-nome {
+      font-size: 20px;
+      color: #C5A253;
+      margin-top: 3px;
+      line-height: 1.5;
+      font-weight: 300;
+    }
+
+    .item-preço {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 500;
+      position: relative;
+      left: 90px;
+      color: #C5A253;
+    }
+    /* ---- Footer ---- */
+    .footer {
+      text-align: center;
+      margin-top: 9px;
+      padding-top: 9px;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 25px;
+      color:#C5A253;
+    }
+
+
+   
